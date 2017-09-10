@@ -1,3 +1,6 @@
+
+**Ring ORM now currently support Sqlite, Microsoft SQL Server, MySql, PostgreSQL**
+
 ```java
 String url = "D:\\folder\\sqlconnection.xml";
 OrmFactory.config(url);
@@ -41,5 +44,3 @@ MySql
     </database>
 </configuration>
 ```
-
-**Ring ORM now currently support Sqlite, Microsoft SQL Server, MySql, PostgreSQL**
