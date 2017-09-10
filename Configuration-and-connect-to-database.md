@@ -1,5 +1,3 @@
-# Database connection configuration
-
 ```java
 String url = "D:\\folder\\sqlconnection.xml";
 OrmFactory.config(url);
@@ -44,3 +42,4 @@ MySql
 </configuration>
 ```
 
+**Ring ORM now currently support Sqlite, Microsoft SQL Server, MySql, PostgreSQL**
